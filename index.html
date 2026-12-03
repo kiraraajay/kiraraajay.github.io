@@ -3,135 +3,281 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document Converter - Official Website</title>
-
+    <title>DC PDF Converter &amp; ZIP Maker - Official Site &amp; Privacy Policy</title>
     <style>
+        :root {
+            --primary-color: #00897B;
+            --primary-dark: #00695C;
+            --secondary-color: #26A69A;
+            --text-color: #2C3E50;
+            --bg-color: #F4F6F9;
+            --card-bg: #FFFFFF;
+        }
+
         body {
-            font-family: Arial, sans-serif;
-            background: #f4f6f9;
+            font-family: 'Segoe UI', Roboto, -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-color);
             margin: 0;
             padding: 0;
-            color: #333;
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary-color));
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+            font-size: 32px;
+            font-weight: 700;
+        }
+
+        header p {
+            margin: 0;
+            opacity: 0.9;
+            font-size: 16px;
+        }
+
+        nav {
+            background: white;
+            display: flex;
+            justify-content: center;
+            border-bottom: 1px solid #E0E0E0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            padding: 16px 24px;
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            border-bottom: 3px solid transparent;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--primary-color);
+            border-bottom-color: var(--primary-color);
         }
 
         .container {
-            max-width: 900px;
-            margin: 40px auto;
-            background: #fff;
-            padding: 40px;
-            border-radius: 10px;
-            box-shadow: 0 2px 10px rgba(0,0,0,.1);
+            max-width: 960px;
+            margin: 30px auto;
+            padding: 0 20px;
         }
 
-        h1 {
-            color: #1976D2;
-            margin-bottom: 10px;
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 36px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
         }
 
         h2 {
-            margin-top: 30px;
-            color: #444;
+            color: var(--primary-dark);
+            border-bottom: 2px solid #E0F2F1;
+            padding-bottom: 8px;
+            margin-top: 32px;
+            font-size: 22px;
         }
 
-        p {
-            line-height: 1.7;
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        h3 {
+            color: var(--primary-color);
+            margin-top: 20px;
+            font-size: 18px;
         }
 
         ul {
-            line-height: 1.8;
+            padding-left: 24px;
         }
 
-        a {
-            color: #1976D2;
+        li {
+            margin-bottom: 8px;
+        }
+
+        .btn-playstore {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--primary-color);
+            color: white;
+            padding: 14px 28px;
+            border-radius: 30px;
             text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            box-shadow: 0 4px 10px rgba(0,137,123,0.3);
+            transition: transform 0.2s, background 0.2s;
+            margin-top: 15px;
+        }
+
+        .btn-playstore:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        .contact-box {
+            background: #E0F2F1;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid var(--primary-color);
+            margin-top: 20px;
         }
 
         footer {
-            margin-top: 40px;
             text-align: center;
-            color: gray;
+            padding: 30px;
+            color: #78909C;
             font-size: 14px;
-        }
-
-        .button {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 12px 24px;
-            background: #1976D2;
-            color: white;
-            border-radius: 5px;
-            text-decoration: none;
-        }
-
-        .button:hover {
-            background: #1565C0;
         }
     </style>
 </head>
-
 <body>
+
+<header>
+    <h1>DC PDF Converter &amp; ZIP Maker</h1>
+    <p>Official App Site, Privacy Policy &amp; Terms of Service</p>
+</header>
+
+<nav>
+    <a href="#about">About &amp; App</a>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#terms">Terms of Service</a>
+    <a href="#contact">Contact</a>
+</nav>
 
 <div class="container">
 
-    <h1>Document Converter</h1>
+    <!-- About Section -->
+    <section id="about" class="card">
+        <h2>About the App</h2>
+        <p>
+            <strong>DC PDF Converter &amp; ZIP Maker</strong> is a comprehensive Android application designed to help you convert, compress, and manage your documents and media files securely on your device.
+        </p>
 
-    <p>
-        Document Converter is an easy-to-use Android application that helps
-        you convert, compress, and manage your documents and media files quickly.
-    </p>
+        <h3>Key Features:</h3>
+        <ul>
+            <li>📄 <strong>Image to PDF Converter:</strong> Convert single or multiple images into high-quality PDF files.</li>
+            <li>📑 <strong>Document Tools:</strong> Word to PDF, Excel to PDF, PPT to PDF, HTML to PDF, and Markdown to PDF.</li>
+            <li>🗜 <strong>ZIP Creator &amp; Extractor:</strong> Compress files into ZIP archives easily.</li>
+            <li>🖼 <strong>Image &amp; Video Compressor:</strong> Reduce file size without losing quality.</li>
+            <li>🔒 <strong>PDF Security Tools:</strong> Lock, Unlock, Merge, and Add Watermark to PDF files.</li>
+            <li>📷 <strong>Document Scanner:</strong> Scan paper documents using your camera.</li>
+            <li>🏷 <strong>QR &amp; Barcode Generator:</strong> Create instant custom QR codes and barcodes.</li>
+        </ul>
 
-    <h2>Features</h2>
-
-    <ul>
-        <li>📄 Image to PDF Converter</li>
-        <li>📑 PDF Creator</li>
-        <li>🗜 ZIP File Creator</li>
-        <li>🖼 Image Compressor</li>
-        <li>🎥 Video Compressor</li>
-        <li>📁 File Manager</li>
-        <li>⚡ Fast & Secure Processing</li>
-    </ul>
-
-    <h2>About</h2>
-
-    <p>
-        Document Converter is designed to simplify everyday document
-        management with fast processing and an intuitive interface.
-        Whether you need to convert images into PDFs, compress files to
-        save storage, or organize your documents, this app provides a
-        reliable solution.
-    </p>
-
-    <h2>Google Play</h2>
-
-    <p>
-        Download the latest version from Google Play.
-    </p>
-
-    <a class="button"
-       href="https://play.google.com/store/apps/details?id=com.ajay.documentconverter"
-       target="_blank">
-       View on Google Play
-    </a>
-
-    <h2>Contact</h2>
-
-    <p>
-        📧 Email:
-        <a href="mailto:ajaykirara15@gmail.com">
-            ajaykirara15@gmail.com
+        <a class="btn-playstore" href="https://play.google.com/store/apps/details?id=com.ajay.documentconverter" target="_blank">
+            Get it on Google Play
         </a>
-    </p>
+    </section>
 
-    <p>
-        👨‍💻 Developer: Ajay Kirara
-    </p>
+    <!-- Privacy Policy Section -->
+    <section id="privacy" class="card">
+        <h2>Privacy Policy</h2>
+        <p><strong>Effective Date:</strong> March 1, 2026</p>
+        <p>
+            This Privacy Policy describes how <strong>Ajay Kirara</strong> ("Developer", "we", "us", or "our") collects, uses, and discloses information in connection with the <strong>DC PDF Converter &amp; ZIP Maker</strong> mobile application ("App").
+        </p>
 
-    <footer>
-        © 2026 Document Converter. All Rights Reserved.
-    </footer>
+        <h3>1. Information Collection and Storage</h3>
+        <p>
+            <strong>Local Processing &amp; Privacy First:</strong> All document conversions, file compressions, scanners, and PDF processing occur locally on your Android device. We do NOT upload, inspect, or store your private documents, images, or converted files on any external server.
+        </p>
+
+        <h3>2. Device Permissions Used</h3>
+        <ul>
+            <li><strong>Camera Permission (CAMERA):</strong> Required only if you choose to use the Document Scanner feature to capture images of physical documents.</li>
+            <li><strong>Storage Access (READ/WRITE_EXTERNAL_STORAGE):</strong> Required to allow you to select files for conversion and save converted PDF/ZIP files directly to your device storage.</li>
+            <li><strong>Billing Permission (com.android.vending.BILLING):</strong> Required to support optional Google Play In-App Purchases for Pro subscriptions.</li>
+        </ul>
+
+        <h3>3. Third-Party Services &amp; Analytics</h3>
+        <p>
+            To provide ads, app stability, and subscription management, the App integrates third-party services that may collect device identifiers:
+        </p>
+        <ul>
+            <li><strong>Google Mobile Ads (AdMob):</strong> Used to display ads. AdMob uses the Android Advertising ID (AD_ID) for ad serving. Refer to <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>.</li>
+            <li><strong>Google Firebase Services (Auth, Realtime Database, Crashlytics):</strong> Used for optional login, subscription entitlement syncing, and anonymized crash reporting to improve app stability. Refer to <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a>.</li>
+            <li><strong>Google Play Billing:</strong> Handles secure payment processing for optional Pro plans. We do not store your credit card or financial details.</li>
+        </ul>
+
+        <h3>4. Children's Privacy</h3>
+        <p>
+            Our App does not knowingly collect or solicit personal information from children under 13 years of age.
+        </p>
+
+        <h3>5. Contact Us for Privacy Concerns</h3>
+        <p>
+            If you have any questions or suggestions regarding this Privacy Policy, feel free to contact us at:
+        </p>
+        <div class="contact-box">
+            <strong>Developer:</strong> Ajay Kirara<br>
+            <strong>Email:</strong> <a href="mailto:ajaykirara15@gmail.com">ajaykirara15@gmail.com</a>
+        </div>
+    </section>
+
+    <!-- Terms of Service Section -->
+    <section id="terms" class="card">
+        <h2>Terms of Service</h2>
+        <p><strong>Effective Date:</strong> March 1, 2026</p>
+        
+        <h3>1. Acceptance of Terms</h3>
+        <p>
+            By downloading, installing, or using <strong>DC PDF Converter &amp; ZIP Maker</strong>, you agree to be bound by these Terms of Service.
+        </p>
+
+        <h3>2. Use of Service</h3>
+        <p>
+            You agree to use the App only for lawful purposes. You are solely responsible for all files, documents, and content processed using the App.
+        </p>
+
+        <h3>3. Intellectual Property</h3>
+        <p>
+            The App, including its code, logo, design, and UI, is owned by Ajay Kirara and protected by copyright laws.
+        </p>
+
+        <h3>4. Subscriptions &amp; In-App Purchases</h3>
+        <p>
+            Optional Pro subscriptions are processed securely via Google Play. You can manage or cancel subscriptions anytime in your Google Play Account Settings.
+        </p>
+
+        <h3>5. Disclaimer of Warranties</h3>
+        <p>
+            The App is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="card">
+        <h2>Contact &amp; Support</h2>
+        <p>
+            If you need support, have feature requests, or require account recovery help:
+        </p>
+        <div class="contact-box">
+            <p>📧 <strong>Email:</strong> <a href="mailto:ajaykirara15@gmail.com">ajaykirara15@gmail.com</a></p>
+            <p>👨‍💻 <strong>Developer:</strong> Ajay Kirara</p>
+            <p>🌐 <strong>Package ID:</strong> <code>com.ajay.documentconverter</code></p>
+        </div>
+    </section>
 
 </div>
+
+<footer>
+    &copy; 2026 DC PDF Converter &amp; ZIP Maker. All Rights Reserved.
+</footer>
 
 </body>
 </html>
